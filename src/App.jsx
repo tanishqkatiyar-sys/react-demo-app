@@ -5,9 +5,9 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import { Routes, Route } from "react-router-dom";
 
-import Login from "./pages/Login";
-import Mains from "./pages/Main";
-import Detail from "./pages/Detail";
+import Login from "./Pages/Login";
+import Main from "./Pages/Main";
+import Detail from "./Pages/Detail";
 
 function App() {
   return (

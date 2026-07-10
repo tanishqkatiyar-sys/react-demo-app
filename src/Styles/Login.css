@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+
+.login-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(135deg,#020617,#0f172a,#111827,#1e293b);
+    background-size:400% 400%;
+    animation:gradientMove 18s ease infinite;
+    font-family:'Poppins',sans-serif;
+}
+
+
+
+.login-container::before{
+    content:"";
+    position:absolute;
+    width:600px;
+    height:600px;
+    background:#2563eb;
+    border-radius:50%;
+    filter:blur(180px);
+    opacity:.18;
+    top:-220px;
+    left:-180px;
+    animation:blobOne 12s ease-in-out infinite;
+}
+
+.login-container::after{
+    content:"";
+    position:absolute;
+    width:550px;
+    height:550px;
+    background:#7c3aed;
+    border-radius:50%;
+    filter:blur(170px);
+    opacity:.16;
+    bottom:-220px;
+    right:-180px;
+    animation:blobTwo 14s ease-in-out infinite;
+}
+
+
+
+.login-container{
+    background-image:
+        radial-gradient(circle at 20% 20%,rgba(255,255,255,.08) 2px,transparent 2px),
+        radial-gradient(circle at 80% 40%,rgba(255,255,255,.06) 1px,transparent 1px),
+        radial-gradient(circle at 40% 80%,rgba(255,255,255,.05) 2px,transparent 2px);
+    background-size:
+        220px 220px,
+        280px 280px,
+        340px 340px;
+    animation:
+        gradientMove 18s ease infinite,
+        particles 25s linear infinite;
+}
+
+
+
+.login-card{
+
+    position:relative;
+    z-index:10;
+
+    width:420px;
+
+    padding:45px;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    animation:cardFloat 5s ease-in-out infinite;
+
+}
+
+
+
+.login-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    padding:2px;
+
+    border-radius:24px;
+
+    background:linear-gradient(
+        90deg,
+        #2563eb,
+        #06b6d4,
+        #7c3aed,
+        #ec4899,
+        #2563eb
+    );
+
+    background-size:400%;
+
+    animation:borderAnimation 8s linear infinite;
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite:xor;
+    mask-composite:exclude;
+}
+
+
+
+.login-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:2px;
+
+    border-radius:22px;
+
+    background:rgba(15,23,42,.75);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    z-index:-1;
+
+}
+
+
+
+.login-card h1{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+    font-size:2.4rem;
+
+    font-weight:700;
+
+    background:linear-gradient(
+        90deg,
+        #60a5fa,
+        #38bdf8,
+        #818cf8
+    );
+
+  
+    background-clip:text;
+
+
+    -webkit-background-clip:text;
+
+
+    color:transparent;
+
+
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:0 0 20px rgba(96,165,250,.35);
+}
+
+
+.subtitle{
+
+    text-align:center;
+
+    color:#94a3b8;
+
+    margin-bottom:35px;
+
+    font-size:15px;
+}
+
+
+
+.login-card input{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-bottom:20px;
+
+    border-radius:14px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    background:rgba(255,255,255,.06);
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.35s;
+
+}
+
+.login-card input::placeholder{
+
+    color:#bfc7d5;
+}
+
+.login-card input:focus{
+
+    outline:none;
+
+    border-color:#3b82f6;
+
+    background:rgba(255,255,255,.1);
+
+    box-shadow:
+        0 0 0 2px rgba(59,130,246,.15),
+        0 0 20px rgba(37,99,235,.35),
+        0 0 40px rgba(37,99,235,.15);
+
+}
+
+
+
+.login-card button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+        90deg,
+        #2563eb,
+        #7c3aed,
+        #2563eb
+    );
+
+    background-size:300%;
+
+    animation:buttonGradient 5s linear infinite;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+
+.login-card button::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.25);
+
+    transform:skewX(-25deg);
+
+    transition:.7s;
+
+}
+
+.login-card button:hover::before{
+
+    left:140%;
+}
+
+.login-card button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 10px 35px rgba(37,99,235,.45);
+
+}
+
+
+
+.error{
+
+    margin-top:20px;
+
+    color:#ff6b6b;
+
+    text-align:center;
+
+    font-weight:600;
+
+}
+
+
+
+@keyframes gradientMove{
+
+0%{background-position:0% 50%;}
+
+50%{background-position:100% 50%;}
+
+100%{background-position:0% 50%;}
+
+}
+
+@keyframes blobOne{
+
+0%,100%{
+transform:translate(0,0);
+}
+
+50%{
+transform:translate(120px,80px);
+}
+
+}
+
+@keyframes blobTwo{
+
+0%,100%{
+transform:translate(0,0);
+}
+
+50%{
+transform:translate(-120px,-80px);
+}
+
+}
+
+@keyframes particles{
+
+0%{
+background-position:
+0 0,
+0 0,
+0 0;
+}
+
+100%{
+background-position:
+-300px 250px,
+250px -250px,
+-250px 180px;
+}
+
+}
+
+@keyframes borderAnimation{
+
+0%{
+background-position:0%;
+}
+
+100%{
+background-position:400%;
+}
+
+}
+
+@keyframes buttonGradient{
+
+0%{
+background-position:0%;
+}
+
+100%{
+background-position:300%;
+}
+
+}
+
+@keyframes cardFloat{
+
+0%,100%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-8px);
+}
+
+}
+
+
+
+@media(max-width:500px){
+
+.login-card{
+
+width:92%;
+
+padding:35px 25px;
+
+}
+
+.login-card h1{
+
+font-size:2rem;
+
+}
+
+}
+
+.login-container::before,
+.login-container::after,
+.login-card::before,
+.login-card::after{
+    pointer-events: none;
+}
+
+.login-card > *{
+    position: relative;
+    z-index: 2;
+}

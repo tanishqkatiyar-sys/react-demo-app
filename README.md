@@ -55,33 +55,60 @@ A responsive React application built as part of a technical interview task. The 
 ## Project Structure
 
 ```
-src/
+## Project Structure
+
+```text
+react-demo-app/
 │
-├── context/
-│   └── AuthContext.jsx
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
 │
-├── Pages/
-│   ├── Login.jsx
-│   ├── Mains.jsx
-│   └── Detail.jsx
+├── src/
+│   ├── context/
+│   │   └── AuthContext.jsx
+│   │
+│   ├── Pages/
+│   │   ├── Login.jsx
+│   │   ├── Main.jsx
+│   │   └── Detail.jsx
+│   │
+│   ├── services/
+│   │   └── api.js
+│   │
+│   ├── Styles/
+│   │   ├── Global.css
+│   │   ├── Login.css
+│   │   ├── Main.css
+│   │   └── Detail.css
+│   │
+│   ├── tests/
+│   │   ├── Login.test.jsx
+│   │   ├── Main.test.jsx
+│   │   ├── Detail.test.jsx
+│   │   └── test-utils.jsx
+│   │
+│   ├── assets/
+│   │   ├── hero.png
+│   │   ├── react.svg
+│   │   └── vite.svg
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
 │
-├── services/
-│   └── api.js
-│
-├── styles/
-│   ├── Login.css
-│   ├── Main.css
-│   └── Detail.css
-│
-├── tests/
-│   ├── Login.test.jsx
-│   ├── Main.test.jsx
-│   ├── Detail.test.jsx
-│   └── test-utils.jsx
-│
-├── App.jsx
-├── main.jsx
-└── index.css
+├── .gitignore
+├── babel.config.cjs
+├── eslint.config.js
+├── index.html
+├── jest.config.cjs
+├── jest.setup.js
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
+```
 ```
 
 ---
